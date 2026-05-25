@@ -1,0 +1,18 @@
+         11 function calls in 0.003 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.003    0.003 profiling_optimizado.py:14(ejecutar)
+        1    0.002    0.002    0.003    0.003 codigo_optimizado.py:14(buscar_primos_optimizado)
+        1    0.000    0.000    0.001    0.001 fromnumeric.py:1993(nonzero)
+        1    0.000    0.000    0.001    0.001 fromnumeric.py:48(_wrapfunc)
+        1    0.000    0.000    0.000    0.000 {method 'nonzero' of 'numpy.ndarray' objects}
+        1    0.000    0.000    0.000    0.000 numeric.py:170(ones)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method numpy.empty}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        1    0.000    0.000    0.000    0.000 multiarray.py:1085(copyto)
+        1    0.000    0.000    0.000    0.000 fromnumeric.py:1989(_nonzero_dispatcher)
+
+
